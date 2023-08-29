@@ -19,3 +19,8 @@ Notice that the project is being shared with Test_User, so that user will be abl
 When clicking to edit the project, a task list will be displayed, with a placeholder tab to log hours completed in a time span. First, users can assign themselves to different tasks within the project. The list of assigned users will appear next to the task name for each respective task. As shown in the visual, Test_User_Two is logged in (shown in the URL path), but Test_User_Two can see that Test_User has assigned themselves "Task 1". 
 
 ![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/62f3b4ba-8747-4d06-9a87-19d46dd90ca6)
+
+
+When the user clicks "Calculate Statistics", the project statistics category will show the actual completion date specified during project creation, the estimated completion date calculated based on the rate at which work in hours is being completed, the total work done by each person (from most to least), and a brief summary of the tasks left to be completed. For example, the visual shows this:
+
+![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/77ccf684-f76d-4865-970e-ff8db5a7db51)
