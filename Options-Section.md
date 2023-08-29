@@ -9,6 +9,13 @@ If you are a new user, you will likely want to click on "Create a Project" and e
 
 For the purposes of demonstrating sharing an account, a new test account can be made with the credentials "Test_User_Two" and "Test_Password_Two" and the project can be created and shared from those accounts. For example,
 
-![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/7772dbd2-3221-486d-8419-3ee2717efb87)
+![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/da875302-2d9a-4ac6-ad90-aa9c8df8bc80)
+
+Notice that the project is being shared with Test_User, so that user will be able to see all the details associated with the projects in their "View Projects" route when they sign in next. This is the page both users will encounter when they click on "View Projects" on the "Options" page. 
+
+![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/260a5354-59ca-470a-a34e-3b097618fd71)
 
 
+When clicking to edit the project, a task list will be displayed, with a placeholder tab to log hours completed in a time span. First, users can assign themselves to different tasks within the project. The list of assigned users will appear next to the task name for each respective task. As shown in the visual, Test_User_Two is logged in (shown in the URL path), but Test_User_Two can see that Test_User has assigned themselves "Task 1". 
+
+![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/62f3b4ba-8747-4d06-9a87-19d46dd90ca6)
