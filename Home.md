@@ -17,5 +17,6 @@ Sign In:
 ![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/2b2ceb28-69ff-492d-88ce-a754d4cd0321)
 
 
+After you do this, you will see a prompt to put in more information about yourself, including first name, last name, and project interests.
 
-
+![image](https://github.com/sachinsr1/project_management_tool/assets/114034505/346ab61e-5283-41a1-b023-ff84bdd6ff9b)
